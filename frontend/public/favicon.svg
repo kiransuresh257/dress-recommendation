@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="dressGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#EC4899;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B5CF6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Background Circle -->
+  <circle cx="50" cy="50" r="48" fill="url(#dressGradient)"/>
+  <!-- Dress Icon -->
+  <path d="M50 18 L40 28 L42 32 L38 70 L32 78 L68 78 L62 70 L58 32 L60 28 Z" 
+        fill="white" 
+        stroke="white" 
+        stroke-width="2" 
+        stroke-linejoin="round"/>
+  <!-- Dress Neckline -->
+  <path d="M44 28 Q50 35 56 28" 
+        fill="none" 
+        stroke="url(#dressGradient)" 
+        stroke-width="3" 
+        stroke-linecap="round"/>
+  <!-- Waist Belt -->
+  <rect x="40" y="42" width="20" height="4" rx="2" fill="url(#dressGradient)"/>
+  <!-- Sparkle -->
+  <circle cx="75" cy="25" r="3" fill="white" opacity="0.9"/>
+  <circle cx="80" cy="30" r="2" fill="white" opacity="0.7"/>
+</svg>
